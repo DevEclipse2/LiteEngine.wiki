@@ -1,1 +1,1 @@
-[commands](url)
+[commands](console)
